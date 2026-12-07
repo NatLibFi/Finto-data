@@ -97,7 +97,7 @@ nameOfPlace=RDAP.P70001
 
 EDTF=URIRef('http://id.loc.gov/datatypes/edtf')
 
-FINTO_API_BASE="https://api.finto.fi/rest/v1/"
+FINTO_API_BASE="https://vanha.finto.fi/rest/v1/"
 
 # Create a reusable session with retry logic
 session = requests.Session()
