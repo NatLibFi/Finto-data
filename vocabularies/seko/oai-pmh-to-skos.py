@@ -119,10 +119,16 @@ def format_timestamp(ts):
         h = int(ts[6:8])
         m = int(ts[8:10])
         s = int(ts[10:12])
-        dt = datetime.now(ZoneInfo("Europe/Helsinki"))
-        tzh = dt.strftime('%z')[:3]
-        tzm = dt.strftime('%z')[3:]
-        return f"{year:04d}-{mon:02d}-{day:02d}T{h:02d}:{m:02d}:{s:02d}{tzh:03s}:{tzm:02s}"
+        tz = ZoneInfo("Europe/Helsinki")
+        dt = datetime(year, mon, day, h, m, s, tzinfo=tz)
+        return dt.isoformat()  # e.g. "2024-01-15T14:30:00+02:00"
+    
+        tz = ZoneInfo("Europe/Helsinki")
+        #tzh = dt.strftime('%z')[:3]
+        #tzm = dt.strftime('%z')[3:]
+        #return f"{year:04d}-{mon:02d}-{day:02d}T{h:02d}:{m:02d}:{s:02d}{tzh:03s}:{tzm:02s}"
+        dt = datetime(year, mon, day, h, m, s, tzinfo=tz)
+        return dt.isoformat
     else:
         return "%04d-%02d-%02d" % (year, mon, day)
 
