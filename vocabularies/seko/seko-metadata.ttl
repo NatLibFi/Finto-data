@@ -1,10 +1,13 @@
-@prefix seko: <http://urn.fi/urn:nbn:fi:au:seko:> .
+@prefix seko: <http://urn.fi/URN:NBN:fi:au:seko:> .
+@prefix sekometa: <http://urn.fi/URN:NBN:fi:au:seko-meta:> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/>.
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 seko: a skos:ConceptScheme ;
     dc:publisher "National Library of Finland"@en,
@@ -29,3 +32,9 @@ Voit ehdottaa uusia termejä ja muutoksia sanastoon Finto.fi-etusivun ylälaidan
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
     foaf:homepage <https://www.kiwi.fi/display/Finto/SEKO+-+Suomalainen+esityskokoonpanosanasto> .
 
+sekometa:marcCode a rdf:DatatypeProperty ;
+    rdfs:label "MARC code"@en,
+        "MARC-koodi"@fi,
+        "MARC-kod"@sv ;
+    rdfs:domain skos:Concept ;
+    rdfs:range xsd:string .
