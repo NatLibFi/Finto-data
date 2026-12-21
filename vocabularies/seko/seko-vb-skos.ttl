@@ -1,9 +1,19 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix seko: <http://urn.fi/URN:NBN:fi:au:seko:> .
+@prefix sekometa: <http://urn.fi/URN:NBN:fi:au:seko-meta:> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sekometa:marcCode a rdf:DatatypeProperty ;
+    rdfs:label "MARC code"@en,
+        "MARC-koodi"@fi,
+        "MARC-kod"@sv ;
+    rdfs:domain skos:Concept ;
+    rdfs:range xsd:string .
 
 seko:00003 a skos:Concept ;
     dct:created "2016-03-15"^^xsd:date ;
@@ -6847,11 +6857,11 @@ seko:00755 a skos:Concept ;
 
 seko:00756 a skos:Concept ;
     dct:created "2016-03-15"^^xsd:date ;
-    dct:modified "2026-12-18T16:39:04"^^xsd:dateTime ;
+    dct:modified "2026-12-21T16:49:29"^^xsd:dateTime ;
+    sekometa:marcCode "ta" ;
     skos:broader seko:00398 ;
     skos:exactMatch <http://id.loc.gov/authorities/performanceMediums/mp2013015535> ;
     skos:inScheme seko: ;
-    skos:notation "ta" ;
     skos:note "Moderni harppu, jossa osa sävelistä saadaan käyttöön pedaalien avulla. Nimitystä käytetään lähinnä silloin, kun halutaan korostaa, ettei kyseessä ole jokin historiallinen harppu tai kromaattinen harppu."@fi ;
     skos:prefLabel "pedaaliharppu"@fi .
 
@@ -15592,7 +15602,7 @@ Voit ehdottaa uusia termejä ja muutoksia sanastoon Finto.fi-etusivun ylälaidan
     dc:title "SEKO - Suomalainen esityskokoonpanosanasto"@fi ;
     dct:language <http://lexvo.org/id/iso639-3/fin> ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> ;
-    dct:modified "2026-12-18T14:40:17+00:00"^^xsd:dateTime ;
+    dct:modified "2026-12-21T15:04:39+00:00"^^xsd:dateTime ;
     skos:hasTopConcept seko:00326,
         seko:01225 ;
     foaf:homepage <https://www.kiwi.fi/display/Finto/SEKO+-+Suomalainen+esityskokoonpanosanasto> .
