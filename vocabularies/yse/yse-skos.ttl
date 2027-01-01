@@ -8,12 +8,6 @@
 @prefix ysemeta: <http://www.yso.fi/onto/yse-meta/> .
 @prefix yso: <http://www.yso.fi/onto/yso/> .
 
-ysemeta:GenreConcept a owl:Class ;
-    rdfs:label "Genre or form term"@en,
-        "Lajityyppi- tai muototermi"@fi,
-        "Genre- eller formterm"@sv ;
-    rdfs:subClassOf skos:Concept .
-
 yse:ryhma_00 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
     skos:member yso:Y313830,
         yso:Y313903,
@@ -369,7 +363,8 @@ yse:ryhma_00 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y513975,
         yso:Y515083,
         yso:Y515108,
-        yso:Y515129 ;
+        yso:Y515129,
+        yso:Y515216 ;
     skos:prefLabel "00 Yleistermit"@fi .
 
 yse:ryhma_02 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -532,7 +527,8 @@ yse:ryhma_09 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y504682,
         yso:Y513091,
         yso:Y515100,
-        yso:Y515102 ;
+        yso:Y515102,
+        yso:Y515186 ;
     skos:prefLabel "09 Kemia"@fi .
 
 yse:ryhma_11 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -788,7 +784,8 @@ yse:ryhma_17 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y504711,
         yso:Y504712,
         yso:Y513943,
-        yso:Y515037 ;
+        yso:Y515037,
+        yso:Y515154 ;
     skos:prefLabel "17 Eläintiede"@fi .
 
 yse:ryhma_18 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -1731,7 +1728,8 @@ yse:ryhma_43 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y511359,
         yso:Y514077,
         yso:Y514543,
-        yso:Y515039 ;
+        yso:Y515039,
+        yso:Y515186 ;
     skos:prefLabel "43 Atk. Tietotekniikka. Tietojenkäsittely"@fi .
 
 yse:ryhma_45 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -2166,7 +2164,9 @@ yse:ryhma_48 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y515131,
         yso:Y515132,
         yso:Y515133,
-        yso:Y515140 ;
+        yso:Y515140,
+        yso:Y515211,
+        yso:Y515218 ;
     skos:prefLabel "48 Lääketiede. Anatomia. Fysiologia. Patologia. Tautioppi. Psykiatria. Hammaslääketiede. Eläinlääketiede. Farmasia. Kauneudenhoito. Hoitomenetelmät"@fi .
 
 yse:ryhma_49 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -2737,7 +2737,6 @@ yse:ryhma_55 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y513502,
         yso:Y513796,
         yso:Y513797,
-        yso:Y515035,
         yso:Y515135 ;
     skos:prefLabel "55 Psykologia"@fi .
 
@@ -3140,7 +3139,8 @@ yse:ryhma_57 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y514939,
         yso:Y515068,
         yso:Y515135,
-        yso:Y515137 ;
+        yso:Y515137,
+        yso:Y515217 ;
     skos:prefLabel "57 Kasvatus. Opetus. Koulutus"@fi .
 
 yse:ryhma_60 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -3695,7 +3695,6 @@ yse:ryhma_67 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y314211,
         yso:Y314234,
         yso:Y314396,
-        yso:Y314567,
         yso:Y314603,
         yso:Y314614,
         yso:Y314618,
@@ -5453,7 +5452,8 @@ yse:ryhma_92 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y392182,
         yso:Y399271,
         yso:Y403060,
-        yso:Y509711 ;
+        yso:Y509711,
+        yso:Y515159 ;
     skos:prefLabel "92 Kuvataide. Maalaustaide. Grafiikka. Kuvanveisto"@fi .
 
 yse:ryhma_94 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -5622,7 +5622,8 @@ yse:ryhma_96 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
         yso:Y504765,
         yso:Y509574,
         yso:Y511336,
-        yso:Y513932 ;
+        yso:Y513932,
+        yso:Y515164 ;
     skos:prefLabel "96 Valokuvaus. Elokuva"@fi .
 
 yse:ryhma_97 a <http://purl.org/iso25964/skos-thes#ConceptGroup> ;
@@ -11563,13 +11564,6 @@ yso:Y515017 a skos:Concept,
     skos:prefLabel "aihefilatelia"@fi ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15017> .
 
-yso:Y515036 a skos:Concept,
-        ysemeta:Concept ;
-    dct:created "2026-10-27"^^xsd:date ;
-    skos:inScheme yse: ;
-    skos:prefLabel "historiallinen muisti"@fi ;
-    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15036> .
-
 yso:Y515038 a skos:Concept,
         ysemeta:Concept ;
     dct:created "2026-10-27"^^xsd:date ;
@@ -11590,15 +11584,6 @@ yso:Y515042 a skos:Concept,
     skos:prefLabel "fashion dolls"@en,
         "muotinuket"@fi ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15042> .
-
-yso:Y515043 a skos:Concept,
-        ysemeta:Concept ;
-    dct:created "2026-10-28"^^xsd:date ;
-    skos:altLabel "metallinpaljastin"@fi ;
-    skos:inScheme yse: ;
-    skos:prefLabel "metallinetsin"@fi,
-        "metalledetekor"@sv ;
-    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15043> .
 
 yso:Y515044 a skos:Concept,
         ysemeta:Concept ;
@@ -11909,6 +11894,263 @@ yso:Y515146 a skos:Concept,
     skos:prefLabel "Gamla varvet (Kokkola)"@fi,
         "Gamla varvet (Karleby)"@sv ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15146> .
+
+yso:Y515152 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GeographicalConcept ;
+    dct:created "2026-12-01"^^xsd:date ;
+    skos:broadMatch yso:p94229 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "Iivantiira (Kuhmo : kylä)"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15152> .
+
+yso:Y515153 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-02"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "cyanide"@en,
+        "syanidi"@fi,
+        "cyanider"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15153> .
+
+yso:Y515156 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-02"^^xsd:date ;
+    skos:altLabel "substantia nigra"@fi,
+        "substantia nigra"@sv,
+        "svarta kärnan"@sv ;
+    skos:inScheme yse: ;
+    skos:prefLabel "substantia nigra"@en,
+        "mustatumake"@fi,
+        "svart substans"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15156> .
+
+yso:Y515161 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-04"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "lapsiperheiden palvelut"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15161> .
+
+yso:Y515168 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-09"^^xsd:date ;
+    skos:broadMatch yso:p2346 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "public domain"@en,
+        "public domain"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15168> .
+
+yso:Y515169 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-09"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "narratiivi"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15169> .
+
+yso:Y515170 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GeographicalConcept ;
+    dct:created "2026-12-09"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "Karvala (Lappajärvi)"@fi ;
+    skos:relatedMatch yso:p236440 ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15170> .
+
+yso:Y515172 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-10"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "national testing"@en,
+        "kansalliset kokeet"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15172> .
+
+yso:Y515173 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GenreConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch <http://urn.fi/URN:NBN:fi:au:slm:s356> ;
+    skos:inScheme yse: ;
+    skos:prefLabel "surrealistiset sarjakuvat"@fi,
+        "surrealistiska tecknade serier"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15173> .
+
+yso:Y515175 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GenreConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch <http://urn.fi/URN:NBN:fi:au:slm:s1382> ;
+    skos:inScheme yse: ;
+    skos:prefLabel "Dokumenttisarjakuvat (korjaus tähän)"@fi,
+        "Dokumentära tecknade serier (korjaus tähän)"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15175> .
+
+yso:Y515176 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GenreConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch <http://urn.fi/URN:NBN:fi:au:slm:s356> ;
+    skos:inScheme yse: ;
+    skos:prefLabel "runosarjakuvat"@fi,
+        "poetiska teknade serier"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15176> .
+
+yso:Y515177 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GenreConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch <http://urn.fi/URN:NBN:fi:au:slm:s356> ;
+    skos:inScheme yse: ;
+    skos:prefLabel "taidesarjakuvat"@fi,
+        "?"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15177> .
+
+yso:Y515178 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GenreConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch <http://urn.fi/URN:NBN:fi:au:slm:s356> ;
+    skos:inScheme yse: ;
+    skos:prefLabel "musiikkisarjakuvat"@fi,
+        "musikserier (?)"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15178> .
+
+yso:Y515179 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:broadMatch yso:p1082 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "makeisvero"@fi ;
+    skos:relatedMatch yso:p1081,
+        yso:p1087 ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15179> .
+
+yso:Y515182 a skos:Concept,
+        ysemeta:Concept,
+        ysemeta:GeographicalConcept ;
+    dct:created "2026-12-11"^^xsd:date ;
+    skos:altLabel "Principality of Moscow"@en,
+        "Moskovan ruhtinaskunta"@fi,
+        "Moskvariket"@sv ;
+    skos:inScheme yse: ;
+    skos:prefLabel "Grand Principality of Moscow"@en,
+        "Moskovan suuriruhtinaskunta"@fi,
+        "storfurstendömet Moskva"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15182> .
+
+yso:Y515184 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-14"^^xsd:date ;
+    skos:altLabel "H-heijaste"@fi,
+        "Hoffmanin refleksi"@fi ;
+    skos:inScheme yse: ;
+    skos:prefLabel "H-reflex"@en,
+        "H-refleksi"@fi,
+        "H-reflex"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15184> .
+
+yso:Y515185 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-14"^^xsd:date ;
+    skos:altLabel "varvaskävely"@fi ;
+    skos:inScheme yse: ;
+    skos:prefLabel "idiopathic toe walking"@en,
+        "idiopaattinen varvistaminen"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15185> .
+
+yso:Y515187 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-15"^^xsd:date ;
+    skos:broadMatch yso:p6275 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "enrvironmental justice"@en,
+        "ympäristöoikeudenmukaisuus"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15187> .
+
+yso:Y515188 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-15"^^xsd:date ;
+    skos:broadMatch yso:p2368 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "critical minerals"@en,
+        "kriittiset mineraalit"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15188> .
+
+yso:Y515191 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-15"^^xsd:date ;
+    skos:broadMatch yso:p2240,
+        yso:p22718 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "yleistajuistaminen"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15191> .
+
+yso:Y515195 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-16"^^xsd:date ;
+    skos:altLabel "kirurginen verkko"@fi ;
+    skos:inScheme yse: ;
+    skos:prefLabel "surgical mesh"@en,
+        "kirurgiset verkot"@fi,
+        "kirurgiskt nät"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15195> .
+
+yso:Y515196 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-16"^^xsd:date ;
+    skos:altLabel "stalagmiitti"@fi,
+        "stalaktiitti"@fi ;
+    skos:inScheme yse: ;
+    skos:prefLabel "speleothem"@en,
+        "tippukivi"@fi,
+        "droppsten"@sv ;
+    skos:relatedMatch yso:p15691 ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15196> .
+
+yso:Y515197 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-16"^^xsd:date ;
+    skos:broadMatch yso:p2630 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "kuntouttava opetus"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15197> .
+
+yso:Y515203 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-21"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "cryptosporidiosis"@en,
+        "kryptosporidioosi"@fi,
+        "kryptosporidios"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15203> .
+
+yso:Y515204 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-21"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "hallintoneuvokset"@fi ;
+    skos:relatedMatch yso:p17259 ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15204> .
+
+yso:Y515210 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-23"^^xsd:date ;
+    skos:altLabel "ennuste"@fi ;
+    skos:inScheme yse: ;
+    skos:prefLabel "prognoosi"@fi,
+        "prognosen"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15210> .
+
+yso:Y515219 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-30"^^xsd:date ;
+    skos:altLabel "paramyxoviridae"@en ;
+    skos:broadMatch yso:p39061 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "paramyxoviruses"@en,
+        "paramyksovirukset"@fi,
+        "paramyxoviridae"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15219> .
 
 yso:Y108419 skos:related yso:Y314081 .
 
@@ -14638,15 +14880,6 @@ yso:Y314561 a skos:Concept,
     skos:inScheme yse: ;
     skos:prefLabel "limuviinat"@fi ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/470> .
-
-yso:Y314567 a skos:Concept,
-        ysemeta:Concept ;
-    dct:created "1999-05-20"^^xsd:date ;
-    dct:modified "2001-07-09"^^xsd:date,
-        "2008-12-16"^^xsd:date ;
-    skos:inScheme yse: ;
-    skos:prefLabel "ohjusiskut"@fi ;
-    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/472> .
 
 yso:Y314569 a skos:Concept,
         ysemeta:Concept ;
@@ -41830,13 +42063,6 @@ yso:Y515034 a skos:Concept,
         "maktskifte / regimskifte"@sv ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15034> .
 
-yso:Y515035 a skos:Concept,
-        ysemeta:Concept ;
-    dct:created "2026-10-27"^^xsd:date ;
-    skos:inScheme yse: ;
-    skos:prefLabel "suhtautuminen"@fi ;
-    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15035> .
-
 yso:Y515037 a skos:Concept,
         ysemeta:Concept ;
     dct:created "2026-10-27"^^xsd:date ;
@@ -42092,6 +42318,70 @@ yso:Y515140 a skos:Concept,
     skos:relatedMatch yso:p29640,
         yso:p7316 ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15140> .
+
+yso:Y515154 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-02"^^xsd:date ;
+    skos:altLabel "maaeläimet"@fi ;
+    skos:broadMatch yso:p2026 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "maaeläimistö"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15154> .
+
+yso:Y515159 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-04"^^xsd:date ;
+    skos:altLabel "artist's multiples"@en ;
+    skos:broadMatch yso:p2851 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "multiples (art)"@en,
+        "multippelit (taide)"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15159> .
+
+yso:Y515164 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-04"^^xsd:date ;
+    skos:inScheme yse: ;
+    skos:prefLabel "multi-camera production"@en,
+        "monikameratuotanto"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15164> .
+
+yso:Y515211 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-23"^^xsd:date ;
+    skos:broadMatch yso:p10851 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "rational pharmacotherapy"@en,
+        "rationaalinen lääkehoito"@fi,
+        "rationell läkemedelsbehandling"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15211> .
+
+yso:Y515216 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-29"^^xsd:date ;
+    skos:broadMatch yso:p6062 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "historical games"@fi ;
+    skos:relatedMatch yso:p6062 ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15216> .
+
+yso:Y515217 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-30"^^xsd:date ;
+    skos:broadMatch yso:p1117,
+        yso:p8790 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "opettajapula"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15217> .
+
+yso:Y515218 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-30"^^xsd:date ;
+    skos:broadMatch yso:p12131,
+        yso:p3532 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "4D virtausmagneettikuvaus"@fi ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15218> .
 
 yso:Y313811 a skos:Concept,
         ysemeta:Concept ;
@@ -50881,6 +51171,17 @@ yso:Y515102 a skos:Concept,
         "metionin"@sv ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15102> .
 
+yso:Y515186 a skos:Concept,
+        ysemeta:Concept ;
+    dct:created "2026-12-15"^^xsd:date ;
+    skos:broadMatch yso:p1801,
+        yso:p21029 ;
+    skos:inScheme yse: ;
+    skos:prefLabel "chemoinformatics"@en,
+        "keminformatiikka t. kemian informatiikka"@fi,
+        "keminformatik"@sv ;
+    foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15186> .
+
 yso:Y313877 a skos:Concept,
         ysemeta:Concept ;
     dct:created "1998-06-23"^^xsd:date ;
@@ -52244,6 +52545,12 @@ yso:Y515135 a skos:Concept,
         "riskialtis leikki"@fi,
         "riskfylld lek"@sv ;
     foaf:homepage <https://github.com/Finto-ehdotus/YSE/issues/15135> .
+
+ysemeta:GenreConcept a owl:Class ;
+    rdfs:label "Genre or form term"@en,
+        "Lajityyppi- tai muototermi"@fi,
+        "Genre- eller formterm"@sv ;
+    rdfs:subClassOf skos:Concept .
 
 yso:Y510979 a skos:Concept,
         ysemeta:Concept ;
